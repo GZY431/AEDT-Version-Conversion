@@ -1,0 +1,62 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aedt-version-converter"
+version = "1.0.0"
+description = "Zero-config HFSS .aedt/.hfss Export-Rebuild version converter (local Ansys only, no PyAEDT required) with optional strict offline AST check."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.9"
+authors = [
+    { name = "AEDT Version Converter Contributors" },
+]
+keywords = [
+    "ansys",
+    "aedt",
+    "hfss",
+    "electromagnetics",
+    "pyaedt",
+    "version-converter",
+    "rf",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering",
+    "Topic :: Scientific/Engineering :: Electronic Design Automation (EDA)",
+]
+dependencies = []
+
+[project.optional-dependencies]
+pyaedt = [
+    "pyaedt>=0.9.0",
+]
+dev = [
+    "pytest>=7.0",
+    "pyinstaller>=6.0",
+]
+
+[project.scripts]
+aedt-convert = "aedt_converter.cli:main"
+aedt-convert-gui = "aedt_converter.gui.app:main"
+
+[project.urls]
+Homepage = "https://github.com/your-org/aedt-version-converter"
+Issues = "https://github.com/your-org/aedt-version-converter/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
