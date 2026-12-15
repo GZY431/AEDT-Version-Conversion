@@ -51,8 +51,8 @@ aedt-convert = "aedt_converter.cli:main"
 aedt-convert-gui = "aedt_converter.gui.app:main"
 
 [project.urls]
-Homepage = "https://github.com/your-org/aedt-version-converter"
-Issues = "https://github.com/your-org/aedt-version-converter/issues"
+Homepage = "https://github.com/GZY431/aedt-version-converter"
+Issues = "https://github.com/GZY431/aedt-version-converter/issues"
 
 [tool.setuptools.packages.find]
 where = ["src"]
